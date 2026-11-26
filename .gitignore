@@ -1,0 +1,11 @@
+build/
+build-profile/
+build-debug/
+build-*/
+*.o
+*.exe
+gmon.out
+profile.txt
+profile2.txt
+callgraph.txt
+input.txt
